@@ -1,7 +1,8 @@
 # Mohamed Amgad Khater
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://eg.linkedin.com/in/moh-amgad)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moh-amgad)
 [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/moh_amgad)
+[![Website](https://img.shields.io/badge/amgad.io-1a1a1a?style=for-the-badge)](https://amgad.io)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mamgad)
 
 ## 👨‍💻 About Me
@@ -33,23 +34,15 @@ I build security products and I break them, which is why they work. These days t
 
 - Discovered and responsibly disclosed critical vulnerabilities in Fortune 500 companies
 - Notable companies: Twitter, Sony, Adobe, TripAdvisor, Ford Motors, Pinterest, Dell
-- Published CVEs:
-  - [CVE-2026-120739](https://www.wordfence.com/threat-intel/vulnerabilities/researchers/mohamed-khater) (Unauthenticated Stored XSS, Optimole WordPress plugin ≤ 4.2.17)
-  - [CVE-2026-120683](https://www.wordfence.com/threat-intel/vulnerabilities/researchers/mohamed-khater) (Unauthenticated Stored XSS, Real Testimonials WordPress plugin 4.1.0)
-  - [CVE-2026-120478](https://www.wordfence.com/threat-intel/vulnerabilities/researchers/mohamed-khater) (Subscriber+ Stored XSS, HivePress WordPress plugin ≤ 1.8.1)
-  - [CVE-2026-111317](https://www.wordfence.com/threat-intel/vulnerabilities/researchers/mohamed-khater) (Unauthenticated Stored XSS, JetFormBuilder WordPress plugin ≤ 3.6.7)
-  - [CVE-2026-62000](https://patchstack.com/database/wordpress/plugin/wc-multivendor-marketplace/vulnerability/wordpress-wcfm-marketplace-plugin-3-8-2-broken-access-control-vulnerability) (Broken Access Control, WCFM Marketplace WordPress plugin ≤ 3.8.2)
-  - [CVE-2026-120524](https://www.wordfence.com/threat-intel/vulnerabilities/id/7793c171-8aca-461c-9942-9f4d075be5ae) (Subscriber+ Stored XSS, News Kit Addons For Elementor WordPress plugin ≤ 1.4.8)
-  - [CVE-2026-116557](https://www.wordfence.com/threat-intel/vulnerabilities/id/b25cc768-3377-41c9-acf5-8f6c993287c9) (Unauthenticated Calendar Note Deletion, WP Booking System WordPress plugin ≤ 2.1.0.5)
-  - [CVE-2026-116752](https://www.wordfence.com/threat-intel/vulnerabilities/id/197252d7-3098-43cd-b680-3d857ddb29ba) (Subscriber+ Stored XSS, GeoDirectory WordPress plugin ≤ 2.8.197)
-  - [CVE-2026-27062](https://patchstack.com/database/wordpress/plugin/wpfunnels/vulnerability/wordpress-wpfunnels-plugin-3-13-5-cross-site-request-forgery-csrf-vulnerability) (Cross-Site Request Forgery, WPFunnels WordPress plugin ≤ 3.13.5)
-  - [CVE-2026-61993](https://patchstack.com/database/wordpress/plugin/blockonomics-bitcoin-payments/vulnerability/wordpress-blockonomics-plugin-3-11-0-cross-site-scripting-xss-vulnerability) (Cross-Site Scripting, Blockonomics WordPress plugin 3.11.0)
-  - [CVE-2026-111413](https://patchstack.com/database/wordpress/plugin/athemeart-theme-helper/vulnerability/wordpress-athemeart-theme-helper-plugin-1-0-8-cross-site-request-forgery-csrf-vulnerability) (Cross-Site Request Forgery, aThemeArt Theme Helper WordPress plugin ≤ 1.0.8)
-  - [CVE-2026-108481](https://patchstack.com/database/wordpress/plugin/patreon-connect/vulnerability/wordpress-patreon-wordpress-plugin-1-10-0-cross-site-request-forgery-csrf-vulnerability) (Cross-Site Request Forgery, Patreon WordPress plugin ≤ 1.10.0)
-  - [CVE-2026-104803](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/wpcom-member/wpcom-member-1727-unauthenticated-authentication-bypass-via-uuid-and-code-parameters-on-social-login-callback) (Unauthenticated Authentication Bypass, WPCOM Member WordPress plugin ≤ 1.7.27)
-  - [CVE-2026-105059](https://patchstack.com/database/wordpress/plugin/delete-all-comments-of-website/vulnerability/wordpress-delete-all-comments-of-wordpress-plugin-7-1-broken-access-control-vulnerability) (Broken Access Control, Delete All Comments of WordPress plugin ≤ 7.1)
-  - [CVE-2026-93620](https://patchstack.com/database/wordpress/plugin/payplus-payment-gateway/vulnerability/wordpress-payplus-payment-gateway-plugin-8-2-5-broken-access-control-vulnerability) (Broken Access Control, PayPlus Payment Gateway WordPress plugin ≤ 8.2.5)
-  - [CVE-2017-1000058](https://www.cve.org/CVERecord?id=CVE-2017-1000058) (Stored XSS at Chevereto CMS), CVE-2018-5222
+- More than 75 published CVEs in WordPress plugins in 2026, disclosed through Wordfence and Patchstack. The most serious of each kind:
+  - [CVE-2026-124997](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/wp-remote-users-sync/wp-remote-users-sync-230-unauthenticated-privilege-escalation-via-account-takeover-via-password-sync-action-cross-site-user-login-collision) (CVSS 9.8): Unauthenticated account takeover, WP Remote Users Sync ≤ 2.3.0
+  - [CVE-2026-104803](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/wpcom-member/wpcom-member-1727-unauthenticated-authentication-bypass-via-uuid-and-code-parameters-on-social-login-callback) (CVSS 9.8): Unauthenticated authentication bypass, WPCOM Member ≤ 1.7.27
+  - [CVE-2026-116557](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/wp-booking-system/wp-booking-system-2105-missing-authorization-to-unauthenticated-arbitrary-calendar-note-deletion-via-wpbs-calendar-remove-note-ajax-action) (CVSS 9.1): Missing authorization (unauthenticated data deletion), WP Booking System ≤ 2.1.0.5
+  - [CVE-2026-111413](https://patchstack.com/database/wordpress/plugin/athemeart-theme-helper/vulnerability/wordpress-athemeart-theme-helper-plugin-1-0-8-cross-site-request-forgery-csrf-vulnerability) (CVSS 8.8): Cross-site request forgery, aThemeArt Theme Helper ≤ 1.0.8
+  - [CVE-2026-149121](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/gamipress/gamipress-823-unauthenticated-sql-injection-via-filterdate-query-parameter) (CVSS 7.5): Unauthenticated SQL injection, GamiPress ≤ 8.2.3
+  - [CVE-2026-115826](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/cf7-multi-step/multi-step-for-contact-form-7-291-insecure-direct-object-reference-to-unauthenticated-arbitrary-submission-deletion-via-cf7mls-db-form-data-id-parameter) (CVSS 7.4): Insecure direct object reference (unauthenticated submission deletion), Multi Step for Contact Form 7 ≤ 2.9.1
+  - [CVE-2026-132205](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/yith-woocommerce-subscription/yith-woocommerce-subscription-4240-unauthenticated-stored-cross-site-scripting-via-billing-address-firstlast-name-via-store-api-checkout) (CVSS 7.2): Unauthenticated stored XSS, YITH WooCommerce Subscription ≤ 4.24.0
+- Full list with advisories: [amgad.io/resume](https://amgad.io/resume/)
 
 ## 🎓 Certifications
 
