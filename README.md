@@ -42,7 +42,7 @@ I build security products and I break them, which is why they work. These days t
   - [CVE-2026-149121](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/gamipress/gamipress-823-unauthenticated-sql-injection-via-filterdate-query-parameter) (CVSS 7.5): Unauthenticated SQL injection, GamiPress ≤ 8.2.3
   - [CVE-2026-115826](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/cf7-multi-step/multi-step-for-contact-form-7-291-insecure-direct-object-reference-to-unauthenticated-arbitrary-submission-deletion-via-cf7mls-db-form-data-id-parameter) (CVSS 7.4): Insecure direct object reference (unauthenticated submission deletion), Multi Step for Contact Form 7 ≤ 2.9.1
   - [CVE-2026-132205](https://www.wordfence.com/threat-intel/vulnerabilities/wordpress-plugins/yith-woocommerce-subscription/yith-woocommerce-subscription-4240-unauthenticated-stored-cross-site-scripting-via-billing-address-firstlast-name-via-store-api-checkout) (CVSS 7.2): Unauthenticated stored XSS, YITH WooCommerce Subscription ≤ 4.24.0
-- Full list with advisories: [amgad.io/resume](https://amgad.io/resume/)
+- Every CVE, grouped by kind, with advisories: [amgad.io/research](https://amgad.io/research/)
 
 ## 🎓 Certifications
 
